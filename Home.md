@@ -6,7 +6,7 @@ As per Wikipedia, SignalR is a free and open-source software library for Microso
 
 Here, as a part of this solution, we considered the following content author operations for processing the push notifications.
 
-* Item Saved
+* Item Saved: The notification will be shown to the Notification center and if the parent root is expanded, the item that was updated by another user will also have an indication in its Gutter area.
 * Item moved to a workflow stage
 * Item approved for publishing
 * Item rejected for publishing
