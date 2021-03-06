@@ -4,7 +4,7 @@ Realtime Notifier uses [SignalR](https://en.wikipedia.org/wiki/SignalR) to send 
 
 As per Wikipedia, SignalR is a free and open-source software library for Microsoft ASP.NET that allows server code to send asynchronous notifications to client-side web applications. The library includes server-side and client-side JavaScript components. 
 
-Here, as a part of this solution, We considered the following operations for processing the push notifications.
+Here, as a part of this solution, we considered the following content author operations for processing the push notifications.
 
 * Item Saved
 * Item moved to a workflow stage
